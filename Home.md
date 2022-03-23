@@ -1,4 +1,4 @@
-# Welcome to Assignment 1!
+# Welcome to Assignment 3!
 
 Find below important information about this project.
 
